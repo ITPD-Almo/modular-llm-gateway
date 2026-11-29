@@ -13,11 +13,11 @@ Written closeout from repository evidence; it does not assert that a separate te
 
 ## What Did Not
 
-| Problem                                                                                            | Root cause                                                                                                                              |
-| -------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| The Sprint 9 review did not take place by the due date.                                            | Confirmed: no meeting occurred and no replacement date is recorded; the cause of the miss is not established by the available evidence. |
-| `QR-09 QRT-01` again got no result.                                                                | Confirmed: no eligible counted-session evidence was recorded during the sprint window.                                                  |
-| Two assigned process tasks (#159, #165) closed through fallback rather than their assigned owners. | Confirmed: the assigned account showed no merged branch or issue activity during the week despite notification.                         |
+| Problem                                                                                            | Root cause                                                                                                                                                                               |
+| -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The Sprint 9 review did not take place by the due date.                                            | Confirmed: no meeting occurred and no replacement date is recorded; the cause of the miss is not established by the available evidence.                                                  |
+| `QR-09 QRT-01` again got no result.                                                                | Confirmed: no eligible counted-session evidence was recorded during the sprint window.                                                                                                   |
+| Two assigned process tasks (#159, #165) closed through fallback rather than their assigned owners. | Confirmed: the tasks were handed over during the week and the merged work landed under fallback owners ([#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181), this report). |
 
 ## Actions
 
