@@ -31,7 +31,7 @@ Start the gateway with my plugins in the order I set.
 
 **Start state:** The test instance runs on the university VM under the reviewed source SHA, using the fixture `$DEPLOY_ROOT/production/releases/<source-sha>/source/examples/ab-plugins.json`, which lists `gateway.plugins.add_metadata.MetadataPlugin` first and `examples.ab_plugin.ABReplacePlugin` second.
 
-**Steps:** Run `llmgw plugins --config <fixture>` to show the configured order, start the isolated instance with `llmgw serve --config <fixture>`, and send `llmgw chat "hello"` from another terminal.
+**Steps:** In the isolated VM test shell, set `PYTHONPATH` to the reviewed `source/` directory from the fixture path above. Run `llmgw plugins --config <fixture>` to show the configured order, start the isolated instance with `llmgw serve --provider fake --config <fixture>`, and send `llmgw chat "hello"` from another terminal.
 
 **Expected result:** `llmgw plugins` prints the two entries in fixture order, the trace shows `metadata` applied first and `ab_replace` applied second, and the final reply is `BBBB`.
 
@@ -46,7 +46,7 @@ See what each plugin did to my request and skip a disabled plugin.
 
 **Start state:** An isolated instance runs on the university VM under the reviewed source SHA with the fixture `$DEPLOY_ROOT/production/releases/<source-sha>/source/examples/slow-plugins.json`: `gateway.plugins.add_metadata.MetadataPlugin`, then `examples.slow_plugin.SlowPlugin`, then `gateway.plugins.uppercase.UppercasePlugin`, using synthetic seed data.
 
-**Steps:** Start `llmgw serve --config <fixture>` and send one `llmgw chat "hello"` request; record the `X-Request-ID`, the reply trace and the hook events for that request ID in the operator log per [the event contract](operations.md#event-contract). Copy the fixture, remove the `gateway.plugins.uppercase.UppercasePlugin` entry, stop the instance, restart it with `llmgw serve --config <edited-fixture>` and send the same request again.
+**Steps:** In the isolated VM test shell, set `PYTHONPATH` to the reviewed `source/` directory from the fixture path above. Start `llmgw serve --provider fake --config <fixture>` and send one `llmgw chat "hello"` request. Record the `X-Request-ID`, reply trace and hook events for that request ID in the operator log per [the event contract](operations.md#event-contract). Copy the fixture, remove the `gateway.plugins.uppercase.UppercasePlugin` entry, stop the instance, start it again in the same shell with `llmgw serve --provider fake --config <edited-fixture>` and send the same request.
 
 **Expected result:** The first reply shows the trace `metadata → uppercase` with `fake: HELLO`; the second reply shows `metadata` only with `fake: hello`, the `uppercase` hook is absent from its trace, and `SlowPlugin` still runs on both requests although it adds no reply trace — prove it with its `request`-stage hook events keyed to each request ID in the operator log.
 
