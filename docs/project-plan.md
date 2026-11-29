@@ -177,6 +177,15 @@ The product backlog refined for SPRINT-10, with no milestone, is [US-05](https:/
 
 #### REL-09
 
+- **Released:** [v0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0) on 2026-11-29, from the closeout commit tagged `v0.9.0`.
+- **Checked QRs:**
+  - [QR-01](quality-requirements/qr/QR-01.md), through the green main product CI.
+
+See the [quality requirement testing plan](#quality-requirement-testing-plan) for the dated evidence; QR-09 remains Not verified and moves to SPRINT-10 with the declared sample/instrumentation shortfall.
+- **Checked UATs:** None. The Sprint 9 review did not take place, so `UAT-01` to `UAT-03` have no results; see [the Week 9 deviations](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
+
+Publishing the maintenance tag does not promote a shared deployment or establish Customer acceptance.
+
 ### SPRINT-10
 
 Provisional, to be finalized after the rescheduled Sprint 9 review: the final release incorporates the selected usability findings, has reproducible evidence and a complete handover, is frozen for the final demonstration, and delivers the final repository state, the 7-minute deck and the reflection.
