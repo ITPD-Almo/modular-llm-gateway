@@ -2,7 +2,7 @@
 
 ## Mohammed-Nour — Claude Code
 
-Claude Code created the Week 9 and Week 10 issue set (#159 to #174) from the pinned Assignment 9 and 10 files, drafted the UAT definitions merged in [#178](https://github.com/ITPD-Almo/modular-llm-gateway/pull/178), applied Ali12hamdan's three review rounds, drafted the Sprint 9/10 planning fields in [#159](https://github.com/ITPD-Almo/modular-llm-gateway/pull/159), and prepared this report, retrospective and closeout.
+Claude Code created the Week 9 and Week 10 issue set (#159 to #174) from the pinned Assignment 9 and 10 files, drafted the UAT definitions merged in [#178](https://github.com/ITPD-Almo/modular-llm-gateway/pull/178), applied Ali12hamdan's three review rounds, drafted the Sprint 9/10 planning fields in [#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181), and prepared this report, retrospective and closeout.
 
 Output was checked against the pinned assignment files, the actual repository state, the CLI source (the `--url` credential rejection and the `--provider` flag were verified in `gateway/cli.py`), and observed CI results before accepting it. The UAT expected outputs were corrected to the fixture results Ali measured in his reviews rather than to guessed traces; nothing was recorded as a UAT result, story verdict or Customer decision because no review took place.
 
@@ -10,7 +10,9 @@ The agent read only public, sanitized repository content. It received no partici
 
 ## Ali12hamdan — Codex
 
-No separate tool-use account was supplied for this week. His review evidence on [#178](https://github.com/ITPD-Almo/modular-llm-gateway/pull/178) shows he executed the fixture configurations against the released gateway with the fake provider, which corrected the expected traces and exposed the `PYTHONPATH` import failure; that evidence was accepted verbatim into the UAT steps. His script and deviation-record pull requests followed the maintained report shapes.
+Ali12hamdan used Codex for the meeting script, the fixture rechecks behind his reviews, and the missing-review edits.
+
+The accepted outputs were checked against the pinned requirements, isolated fake-provider fixture runs, Markdown lint and strict MkDocs. A relative report link failed the strict build and was replaced by the verified evidence permalink. No raw usability material was used for these tasks.
 
 ## atkond2point0
 
