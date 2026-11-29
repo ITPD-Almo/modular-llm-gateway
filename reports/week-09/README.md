@@ -11,12 +11,12 @@ Sprint 10 must reschedule the review, run the three UATs on the deployed build, 
 
 ## Quality plan results
 
-| Test         | Result       | Last check | Evidence                                                                                          |
-| ------------ | ------------ | ---------- | ------------------------------------------------------------------------------------------------- |
-| QR-01 QRT-01 | Passes       | SPRINT-08  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan)                       |
-| QR-02 QRT-01 | Passes       | SPRINT-05  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan)                       |
-| QR-08 QRT-01 | Passes       | SPRINT-06  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan)                       |
-| QR-09 QRT-01 | Not verified | —          | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan)                        |
+| Test         | Result       | Last check | Evidence                                                                    |
+| ------------ | ------------ | ---------- | --------------------------------------------------------------------------- |
+| QR-01 QRT-01 | Passes       | SPRINT-08  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan) |
+| QR-02 QRT-01 | Passes       | SPRINT-05  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan) |
+| QR-08 QRT-01 | Passes       | SPRINT-06  | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan) |
+| QR-09 QRT-01 | Not verified | —          | [Testing plan](../../docs/project-plan.md#quality-requirement-testing-plan) |
 
 `QR-09 QRT-01` was planned for SPRINT-09 but no eligible evidence was recorded, so it is neither a failed check nor a result; the shortfall is declared here and carried into Sprint 10.
 A failed check and a check without a result are distinguished deliberately: only the first three rows have dated results.
@@ -34,25 +34,25 @@ The rescheduled review will use the merged script; the handoff package itself is
 
 ## Coverage
 
-| Deliverable          | Where                                                                                                             |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Deliverable          | Where                                                                                                                                          |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | Sprint plan          | [docs/project-plan.md#sprint-09](../../docs/project-plan.md#sprint-09), [docs/project-plan.md#sprint-10](../../docs/project-plan.md#sprint-10) |
-| UAT record           | [docs/user-acceptance-tests.md](../../docs/user-acceptance-tests.md)                                              |
-| Sprint 9 UAT run     | None: the review did not take place; see [Deviations](#deviations) and the UAT index.                             |
-| `REL-09`             | [docs/project-plan.md#rel-09](../../docs/project-plan.md#rel-09) and the GitHub release.                          |
-| Meeting script       | [reports/week-09/meeting-script.md](meeting-script.md)                                                            |
-| Meeting report       | None: the Sprint 9 review did not take place; see [Deviations](#deviations).                                      |
-| Meeting transcript   | None: there is no meeting recording because no meeting took place.                                                |
-| Sprint retrospective | [reports/week-09/sprint-retrospective.md](sprint-retrospective.md)                                                |
-| AI usage             | [reports/week-09/ai-usage.md](ai-usage.md)                                                                        |
+| UAT record           | [docs/user-acceptance-tests.md](../../docs/user-acceptance-tests.md)                                                                           |
+| Sprint 9 UAT run     | None: the review did not take place; see [Deviations](#deviations) and the UAT index.                                                          |
+| `REL-09`             | [docs/project-plan.md#rel-09](../../docs/project-plan.md#rel-09) and the GitHub release.                                                       |
+| Meeting script       | [reports/week-09/meeting-script.md](meeting-script.md)                                                                                         |
+| Meeting report       | None: the Sprint 9 review did not take place; see [Deviations](#deviations).                                                                   |
+| Meeting transcript   | None: there is no meeting recording because no meeting took place.                                                                             |
+| Sprint retrospective | [reports/week-09/sprint-retrospective.md](sprint-retrospective.md)                                                                             |
+| AI usage             | [reports/week-09/ai-usage.md](ai-usage.md)                                                                                                     |
 
 ## Contribution
 
-| GitHub username   | Contribution                                                                                                                                                          |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| @Mohammed-Nour    | [The UAT definitions #178](https://github.com/ITPD-Almo/modular-llm-gateway/pull/178) and, as fallback coverage, the Sprint 9/10 planning fields [#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181) and this report [#182](https://github.com/ITPD-Almo/modular-llm-gateway/pull/182) |
-| @Ali12hamdan      | [The review script #179](https://github.com/ITPD-Almo/modular-llm-gateway/pull/179), [the missing-review record #180](https://github.com/ITPD-Almo/modular-llm-gateway/pull/180), and three review rounds on #178 with measured fixture outputs |
-| @atkond2point0    | No merged contribution this week; the assigned tasks #159 and #165 were notified and covered by fallback in [#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181) and this report, and the account showed no branch or comment activity during the week. |
+| GitHub username | Contribution                                                                                                                                                                                                                                                                                         |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| @Mohammed-Nour  | [The UAT definitions #178](https://github.com/ITPD-Almo/modular-llm-gateway/pull/178) and, as fallback coverage, the Sprint 9/10 planning fields [#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181) and this report [#182](https://github.com/ITPD-Almo/modular-llm-gateway/pull/182) |
+| @Ali12hamdan    | [The review script #179](https://github.com/ITPD-Almo/modular-llm-gateway/pull/179), [the missing-review record #180](https://github.com/ITPD-Almo/modular-llm-gateway/pull/180), and three review rounds on #178 with measured fixture outputs                                                      |
+| @atkond2point0  | No merged contribution this week; the assigned tasks #159 and #165 were notified and covered by fallback in [#181](https://github.com/ITPD-Almo/modular-llm-gateway/pull/181) and this report, and the account showed no branch or comment activity during the week.                                 |
 
 ## Repository evidence
 
