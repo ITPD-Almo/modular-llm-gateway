@@ -30,7 +30,7 @@ People outside the team run the gateway and write a plugin of their own from the
 
 ### MLS-09
 
-- **Due:** 2026-11-28
+- **Due:** 2026-11-29
 - **Sprints:** [SPRINT-08](#sprint-08), [SPRINT-09](#sprint-09)
 - **Advances:** [TOS-02](threshold-of-success.md#tos-02), [TOS-03](threshold-of-success.md#tos-03), [TOS-04](threshold-of-success.md#tos-04)
 
@@ -164,12 +164,27 @@ See the [quality requirement testing plan](#quality-requirement-testing-plan) fo
 
 ### SPRINT-09
 
-Provisional: the final release incorporates the selected usability findings, has reproducible evidence and a complete handover, is frozen for the final demonstration, and delivers the final repository state, the 7-minute deck and the reflection.
+The three `UAT` journeys run with the Customer on the university VM build at the Sprint 9 review, the quality plan results and threshold goals are reviewed, the Customer's handoff expectations are recorded, and `REL-09` is cut.
 
-- **Due:** 2026-11-28
+- **Due:** 2026-11-29
 - **Sprint Backlog:** [the issues scheduled into SPRINT-09](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/7)
+- **Planned Velocity:** 24
+
+The planned velocity was computed by hand as 2 + 3 + 3 + 5 + 5 + 3 + 3 from the `Story Points` of [US-01](https://github.com/ITPD-Almo/modular-llm-gateway/issues/40), [US-02](https://github.com/ITPD-Almo/modular-llm-gateway/issues/41), [US-03](https://github.com/ITPD-Almo/modular-llm-gateway/issues/42), [US-04](https://github.com/ITPD-Almo/modular-llm-gateway/issues/52), [US-09](https://github.com/ITPD-Almo/modular-llm-gateway/issues/96), [US-11](https://github.com/ITPD-Almo/modular-llm-gateway/issues/110) and [US-12](https://github.com/ITPD-Almo/modular-llm-gateway/issues/111), carried from SPRINT-08 for their verdicts; tasks contribute zero points.
+The Sprint 9 process tasks are [#159](https://github.com/ITPD-Almo/modular-llm-gateway/issues/159) for the planning, [#160](https://github.com/ITPD-Almo/modular-llm-gateway/issues/160) for the `UAT` definitions, [#161](https://github.com/ITPD-Almo/modular-llm-gateway/issues/161) for the meeting script, [#162](https://github.com/ITPD-Almo/modular-llm-gateway/issues/162) for the review and report, [#163](https://github.com/ITPD-Almo/modular-llm-gateway/issues/163) for the results record, [#164](https://github.com/ITPD-Almo/modular-llm-gateway/issues/164) for `REL-09`, [#165](https://github.com/ITPD-Almo/modular-llm-gateway/issues/165) for the Week 9 report and [#166](https://github.com/ITPD-Almo/modular-llm-gateway/issues/166) for the sprint close.
+The in-person review did not take place by the due date; [the Week 9 report declares the deviation](../reports/week-09/README.md#deviations) and `UAT-01` to `UAT-03` are recorded `Not run` in [docs/user-acceptance-tests.md](user-acceptance-tests.md).
+The product backlog refined for SPRINT-10, with no milestone, is [US-05](https://github.com/ITPD-Almo/modular-llm-gateway/issues/65) (8 points), [US-06](https://github.com/ITPD-Almo/modular-llm-gateway/issues/66) (5), [US-07](https://github.com/ITPD-Almo/modular-llm-gateway/issues/67) (5), [US-08](https://github.com/ITPD-Almo/modular-llm-gateway/issues/68) (3), [US-10](https://github.com/ITPD-Almo/modular-llm-gateway/issues/97) (3) and [US-13](https://github.com/ITPD-Almo/modular-llm-gateway/issues/118) (5), 29 points, plus the unscheduled usability-finding issues [#175](https://github.com/ITPD-Almo/modular-llm-gateway/issues/175), [#176](https://github.com/ITPD-Almo/modular-llm-gateway/issues/176) and [#177](https://github.com/ITPD-Almo/modular-llm-gateway/issues/177).
 
 #### REL-09
+
+### SPRINT-10
+
+Provisional, to be finalized after the rescheduled Sprint 9 review: the final release incorporates the selected usability findings, has reproducible evidence and a complete handover, is frozen for the final demonstration, and delivers the final repository state, the 7-minute deck and the reflection.
+
+- **Due:** 2026-12-06
+- **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/8)
+
+#### REL-10
 
 ## Quality Requirement Testing Plan
 
