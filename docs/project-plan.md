@@ -169,13 +169,24 @@ The three `UAT` journeys run with the Customer on the university VM build at the
 - **Due:** 2026-11-29
 - **Sprint Backlog:** [the issues scheduled into SPRINT-09](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/7)
 - **Planned Velocity:** 24
+- **Actual Velocity:** 0
 
 The planned velocity was computed by hand as 2 + 3 + 3 + 5 + 5 + 3 + 3 from the `Story Points` of [US-01](https://github.com/ITPD-Almo/modular-llm-gateway/issues/40), [US-02](https://github.com/ITPD-Almo/modular-llm-gateway/issues/41), [US-03](https://github.com/ITPD-Almo/modular-llm-gateway/issues/42), [US-04](https://github.com/ITPD-Almo/modular-llm-gateway/issues/52), [US-09](https://github.com/ITPD-Almo/modular-llm-gateway/issues/96), [US-11](https://github.com/ITPD-Almo/modular-llm-gateway/issues/110) and [US-12](https://github.com/ITPD-Almo/modular-llm-gateway/issues/111), carried from SPRINT-08 for their verdicts; tasks contribute zero points.
 The Sprint 9 process tasks are [#159](https://github.com/ITPD-Almo/modular-llm-gateway/issues/159) for the planning, [#160](https://github.com/ITPD-Almo/modular-llm-gateway/issues/160) for the `UAT` definitions, [#161](https://github.com/ITPD-Almo/modular-llm-gateway/issues/161) for the meeting script, [#162](https://github.com/ITPD-Almo/modular-llm-gateway/issues/162) for the review and report, [#163](https://github.com/ITPD-Almo/modular-llm-gateway/issues/163) for the results record, [#164](https://github.com/ITPD-Almo/modular-llm-gateway/issues/164) for `REL-09`, [#165](https://github.com/ITPD-Almo/modular-llm-gateway/issues/165) for the Week 9 report and [#166](https://github.com/ITPD-Almo/modular-llm-gateway/issues/166) for the sprint close.
 The in-person review did not take place by the due date and no replacement date is confirmed; [the Week 9 report declares the deviation](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations) and `UAT-01` to `UAT-03` are recorded `Not run` in [docs/user-acceptance-tests.md](user-acceptance-tests.md).
 The product backlog refined for SPRINT-10, with no milestone, is [US-05](https://github.com/ITPD-Almo/modular-llm-gateway/issues/65) (8 points), [US-06](https://github.com/ITPD-Almo/modular-llm-gateway/issues/66) (5), [US-07](https://github.com/ITPD-Almo/modular-llm-gateway/issues/67) (5), [US-08](https://github.com/ITPD-Almo/modular-llm-gateway/issues/68) (3), [US-10](https://github.com/ITPD-Almo/modular-llm-gateway/issues/97) (3) and [US-13](https://github.com/ITPD-Almo/modular-llm-gateway/issues/118) (5), 29 points, plus the unscheduled product follow-up issues from the console prototype [#175](https://github.com/ITPD-Almo/modular-llm-gateway/issues/175), [#176](https://github.com/ITPD-Almo/modular-llm-gateway/issues/176) and [#177](https://github.com/ITPD-Almo/modular-llm-gateway/issues/177).
 
+None of the seven scheduled user stories was accepted or closed in Sprint 9, so the actual velocity is 0 story points. Completed process tasks contribute zero points. At closeout the open stories, [the live review task #162](https://github.com/ITPD-Almo/modular-llm-gateway/issues/162), and [the independent usability task #135](https://github.com/ITPD-Almo/modular-llm-gateway/issues/135) return to the unscheduled backlog. The team will schedule the remaining work after Sprint 10 planning.
+
 #### REL-09
+
+- **Released:** [v0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0) on 2026-11-29.
+- **Checked QRs:**
+  - [QR-01](quality-requirements/qr/QR-01.md) through QRT-01 on the release commit.
+
+  See the [quality requirement testing plan](#quality-requirement-testing-plan) for the dated results.
+
+- **Checked UATs:** None. The Sprint 9 customer review did not take place. [Missing-review record](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations)
 
 ### SPRINT-10
 
@@ -191,9 +202,9 @@ Provisional, to be finalized after the rescheduled Sprint 9 review: the final re
 | QR | QRT | Status | Checked | Planned for sprint | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | [QR-02](quality-requirements/qr/QR-02.md) | [QR-02 QRT-01](quality-requirements/qr/QR-02.md#qrt-01) | Passes | [SPRINT-05](#sprint-05) | [SPRINT-05](#sprint-05) | [Campus staging run on 2026-10-31](https://github.com/ITPD-Almo/modular-llm-gateway/blob/c7dce8ff876d31a57ee0ca93d9428d8444473f6c/reports/week-05/deployment-evidence.md#deployed-qr-02-rerun-through-the-https-gate) |
-| [QR-01](quality-requirements/qr/QR-01.md) | [QR-01 QRT-01](quality-requirements/qr/QR-01.md#qrt-01) | Passes | [SPRINT-08](#sprint-08) | [SPRINT-08](#sprint-08) | [Green product CI at 4dac334](https://github.com/ITPD-Almo/modular-llm-gateway/actions/runs/44942224395) |
+| [QR-01](quality-requirements/qr/QR-01.md) | [QR-01 QRT-01](quality-requirements/qr/QR-01.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [102 tests passed in 18.37 s at e26a699](https://github.com/ITPD-Almo/modular-llm-gateway/actions/runs/46285968035) |
 | [QR-08](quality-requirements/qr/QR-08.md) | [QR-08 QRT-01](quality-requirements/qr/QR-08.md#qrt-01) | Passes | [SPRINT-06](#sprint-06) | [SPRINT-06](#sprint-06) | [Campus staging run on 2026-11-08](https://github.com/ITPD-Almo/modular-llm-gateway/blob/0073150f73e3b755f0f8a29b21cddb1685b7731d/reports/week-06/README.md#qr-08-qrt-01-campus-run) and [release staging re-run](#rel-06) |
-| [QR-09](quality-requirements/qr/QR-09.md) | [QR-09 QRT-01](quality-requirements/qr/QR-09.md#qrt-01) | Not verified | None | [SPRINT-09](#sprint-09) | [Week 8 sample/instrumentation shortfall](usability-tests/ut-01/results.md#limitations) |
+| [QR-09](quality-requirements/qr/QR-09.md) | [QR-09 QRT-01](quality-requirements/qr/QR-09.md#qrt-01) | Not verified | None | [SPRINT-10](#sprint-10) | [Week 8 sample/instrumentation shortfall](usability-tests/ut-01/results.md#limitations) |
 
 ## Progress Monitoring
 
