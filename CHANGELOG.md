@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ### Changed
 
-- Refresh the runtime and development dependency pins (`fastapi` 0.165.0, `pydantic` 2.14.4 with `pydantic-core` 2.50.5, `ruff` 0.17.6, `actions/setup-go` 7.1.0); existing v0.8.0 deployments need no configuration migration or mandatory upgrade. Gateway API/plugin behavior and Python package version 0.7.0 are unchanged.
+- Refresh the compiled runtime dependency pins (`fastapi` 0.165.0, `pydantic` 2.14.4 with `pydantic-core` 2.50.5); existing v0.8.0 deployments need no configuration migration or mandatory upgrade. Gateway API/plugin behavior and Python package version 0.7.0 are unchanged.
 
 ## [0.8.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.8.0) - 2026-11-21
 
