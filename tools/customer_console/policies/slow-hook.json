@@ -1,0 +1,7 @@
+{
+  "plugins": [
+    "gateway.plugins.add_metadata.MetadataPlugin",
+    "gateway.plugins.demo_slow.SlowPlugin",
+    "gateway.plugins.uppercase.UppercasePlugin"
+  ]
+}

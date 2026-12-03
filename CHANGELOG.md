@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ## [Unreleased]
 
+### Added
+
+- Test reviewed plugin files in a local browser console, review what would change, and restore the previous tested revision.
+
 ## [0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0) - 2026-11-29
 
 ### Changed

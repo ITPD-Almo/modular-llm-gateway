@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Gateway Console · Modular LLM Gateway</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to demo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">↠</span> Gateway Console</a>
+      <nav aria-label="Console sections"><a href="#support-policy">Policy testing</a><a href="#drop-ins" id="plugin-nav" hidden>Plugins</a><a href="#playground">Playground</a><a href="#requests">Requests</a><a href="#policies">Policies</a></nav>
+      <span class="connection" id="connection" role="status"><span class="dot"></span> Starting gateway</span>
+    </div>
+  </header>
+  <main id="main" class="layout">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">MODULAR LLM GATEWAY</p>
+        <h1 id="page-title">Gateway policies</h1>
+        <p class="intro-text">Test how plugins handle a request, then inspect what ran by request ID.</p>
+      </div>
+      <div class="context"><span class="pill">Fake provider</span><span class="pill" id="release">Local Docker</span></div>
+    </section>
+
+    <section id="support-policy" class="card workflow" aria-labelledby="workflow-title">
+      <div class="card-heading">
+        <div><h2 id="workflow-title">Support-ticket policy</h2><p>Test a candidate on three sample tickets before making it active.</p></div>
+      </div>
+      <dl class="revision-summary" aria-label="Running policy and rollback target">
+        <div><dt>Active</dt><dd id="active-revision">Starting…</dd><dd id="active-digest" class="response-meta"></dd></div>
+        <div><dt>Previous</dt><dd id="previous-revision">None</dd><dd id="previous-digest" class="response-meta"></dd></div>
+      </dl>
+      <div class="workflow-main">
+        <div>
+          <label for="policy-candidate">Candidate revision</label>
+          <select id="policy-candidate" aria-describedby="candidate-info" disabled></select>
+          <p id="candidate-info" class="field-note"></p>
+          <div class="workflow-actions">
+            <button type="button" class="btn primary" id="test-candidate" disabled>Test candidate</button>
+            <button type="button" class="btn secondary" id="activate-candidate" aria-describedby="candidate-gate" disabled>Review activation</button>
+          </div>
+          <p id="candidate-gate" class="field-note">Waiting for the local gateway.</p>
+        </div>
+        <div>
+          <h3>Try the active policy</h3>
+          <p class="sample-input" id="support-sample"></p>
+          <div class="workflow-actions">
+            <button type="button" class="btn secondary" id="run-support-sample" disabled>Run sample</button>
+            <button type="button" class="btn secondary" id="rollback-policy" disabled>Review rollback</button>
+          </div>
+          <div id="support-sample-result" aria-live="polite" class="support-sample-result"></div>
+        </div>
+      </div>
+      <p id="workflow-message" class="notice" role="status" hidden></p>
+      <ol id="candidate-results" class="candidate-results" aria-label="Candidate check results" hidden></ol>
+    </section>
+
+    <section id="drop-ins" class="card drop-ins" aria-labelledby="folder-title" hidden>
+      <div class="folder-heading">
+        <div><h2 id="folder-title">Test your own plugins</h2><p>Put reviewed Python files in this folder, then test them with synthetic input.</p></div>
+      </div>
+      <div class="folder-path"><code id="plugin-path"></code><button id="copy-plugin-path" type="button">Copy path</button></div>
+      <dl class="revision-summary" aria-label="Drop-in revisions">
+        <div><dt>Active</dt><dd id="folder-active"></dd><dd id="folder-active-digest" class="response-meta"></dd></div>
+        <div><dt>Previous</dt><dd id="folder-previous"></dd><dd id="folder-previous-digest" class="response-meta"></dd></div>
+      </dl>
+      <ol id="plugin-files" class="plugin-files" aria-label="Active folder plugins in order" hidden></ol>
+      <a id="plugin-play" class="inspect-link" href="#playground" hidden>Try the active plugins in the playground</a>
+      <form id="folder-tests" class="folder-tests">
+        <div class="folder-test-tools">
+          <h3>Sample tests</h3>
+          <button type="button" class="text-action" id="add-order-test" disabled>Add order-mask example</button>
+        </div>
+        <div id="folder-cases"></div>
+        <button type="button" class="text-action" id="add-folder-test" disabled>Add test</button>
+        <div class="workflow-actions folder-actions">
+          <button type="submit" class="btn primary" id="test-folder" disabled>Run plugin tests</button>
+          <button type="button" class="btn secondary" id="review-folder-activation" aria-describedby="folder-gate" disabled>Review activation</button>
+          <button type="button" class="btn secondary" id="review-folder-rollback" disabled>Review rollback</button>
+        </div>
+        <p id="folder-gate" class="field-note">Pass the sample tests to enable activation.</p>
+      </form>
+      <p id="plugin-message" class="notice" role="status" hidden></p>
+      <ol id="folder-results" class="candidate-results" aria-label="Drop-in test results" hidden></ol>
+    </section>
+
+    <template id="folder-case-template">
+      <fieldset class="folder-case">
+        <legend></legend>
+        <div class="folder-case-fields">
+          <label class="sample-field">Sample input
+            <textarea name="prompt" rows="2" maxlength="500" required></textarea>
+          </label>
+          <div class="expected-fields">
+            <label>Expected result
+              <select name="mode">
+                <option value="contains">Reply includes or omits text</option>
+                <option value="exact">Exact reply</option>
+                <option value="blocked">Named request hook stops the chat</option>
+              </select>
+            </label>
+            <label><span class="expect-label">Text to include</span><input name="expect" maxlength="500"></label>
+            <label class="omit-field">Text to omit<input name="omit" maxlength="500"></label>
+          </div>
+        </div>
+        <button type="button" class="text-action remove-case">Remove test</button>
+      </fieldset>
+    </template>
+
+    <section id="playground" class="playground" aria-label="Run and compare requests">
+      <form id="run-form" class="card controls" aria-labelledby="run-title">
+        <h2 id="run-title">Run a request</h2>
+        <label for="policy">Policy</label>
+        <select id="policy" aria-describedby="policy-info"><option value="baseline">Baseline</option><option value="ticket-mask" selected>Ticket masking</option></select>
+        <p id="policy-info" class="field-note">Mask a demo ticket before forwarding</p>
+        <label for="prompt">Synthetic prompt</label>
+        <textarea id="prompt" rows="3" maxlength="500" required spellcheck="false" aria-describedby="sample-note">Please summarize DEMO-TICKET-1042.</textarea>
+        <p id="sample-note" class="field-note">Use sample data. Requests stay on this machine.</p>
+        <button class="btn primary" type="submit" id="run-button" disabled>Run request <span aria-hidden="true">→</span></button>
+        <button class="btn secondary" type="button" id="compare-button" disabled>Compare both policies</button>
+        <div class="drill-control">
+          <p><strong>Failure drill</strong><br><span>Observe a controlled timeout and recovery.</span></p>
+          <button class="btn secondary" type="button" id="drill-button" disabled>Run timeout drill</button>
+        </div>
+      </form>
+
+      <article class="card results" aria-labelledby="result-title" id="result-card">
+        <div class="card-heading"><div><h2 id="result-title">Request results</h2><p id="result-summary">Send one request or compare the same input under both policies.</p></div></div>
+        <div id="result-message" class="notice" role="status" aria-live="polite" hidden></div>
+        <div id="response-panels" class="response-panels">
+          <div class="empty-result">
+            <span class="route-chip">Request</span><span aria-hidden="true">→</span><span class="route-chip">Policy hooks</span><span aria-hidden="true">→</span><span class="route-chip">Fake model</span>
+            <p>Results will show the response, the HTTP outcome and the request ID.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="operations" id="requests" aria-labelledby="ops-title">
+      <div class="section-heading"><div><h2 id="ops-title">Operations</h2><p id="history-scope">Requests sent from this session. Latency measures the gateway HTTP round trip.</p></div></div>
+      <dl class="metric-grid">
+        <div class="card metric"><dt>Requests</dt><dd id="metric-requests">0</dd></div>
+        <div class="card metric"><dt>Success rate</dt><dd id="metric-success">—</dd></div>
+        <div class="card metric"><dt>p95 round trip</dt><dd id="metric-latency">—</dd></div>
+        <div class="card metric"><dt>Timeouts</dt><dd id="metric-timeouts">0</dd></div>
+      </dl>
+
+      <div class="diagnostics">
+        <article class="card history" aria-labelledby="history-title">
+          <div class="card-heading"><div><h3 id="history-title">Request history</h3><p>Select a request to inspect its plugin events.</p></div></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Request ID</th><th scope="col">Policy</th><th scope="col">Status</th><th scope="col">Round trip</th></tr></thead>
+            <tbody id="history-body"><tr><td colspan="4" class="empty-row">No requests yet.</td></tr></tbody>
+          </table></div>
+        </article>
+        <article class="card hooks" aria-labelledby="hook-title">
+          <div class="card-heading"><div><h3 id="hook-title" tabindex="-1">Hook timeline</h3><p id="hook-subtitle">Select a request from the history.</p></div></div>
+          <ol id="hook-list" class="hook-list"></ol>
+          <p id="hook-empty" class="empty-row">Plugin events will appear here.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="policies" class="policies" aria-labelledby="policies-title">
+      <div class="section-heading"><div><h2 id="policies-title">Policy catalog</h2><p>Configurations and plugin order for the running previews.</p></div></div>
+      <div id="policy-cards" class="policy-grid"></div>
+    </section>
+    <footer class="footer"><span>Modular LLM Gateway</span><span id="source">Local demonstration</span></footer>
+  </main>
+  <dialog id="change-review" aria-labelledby="change-title">
+    <form method="dialog" class="change-panel">
+      <h2 id="change-title">Review policy change</h2>
+      <div id="change-versions" class="revision-summary"></div>
+      <h3>Plugin changes</h3>
+      <ul id="change-files" class="change-files"></ul>
+      <h3>Checks before switching</h3>
+      <ol id="change-checks" class="change-files"></ol>
+      <div class="workflow-actions change-actions">
+        <button type="submit" value="cancel" class="btn secondary" autofocus>Cancel</button>
+        <button type="submit" value="apply" class="btn primary" id="confirm-change">Apply change</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

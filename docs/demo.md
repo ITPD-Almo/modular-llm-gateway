@@ -2,6 +2,8 @@
 
 One scripted walk-through of the gateway: the normal two-plugin request, a changed order, a removed plugin, a new third-party plugin, and a slow plugin that times out without breaking later requests. Everything is synthetic: the fake provider answers, and no provider key is used.
 
+The [browser console](customer-console.md) provides the support-ticket walkthrough and lets you test your own reviewed plugins before switching revisions.
+
 Install first with the [setup guide](setup.md). Run every step from the repository root with the virtual environment active. Each step starts the gateway in one terminal and sends requests from a second terminal. Stop the gateway with Ctrl+C before the next step, because the plugin list is read only at startup.
 
 The requests below use this helper. The `X-Request-ID` value differs on every run.

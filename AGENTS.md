@@ -25,6 +25,7 @@ The course requirements are routed from [`SKILL.md`](https://github.com/inno-itp
   `requirements-runtime.txt` pins its runtime dependencies. `docs/terminal.md` owns that install/demo recipe.
 - `Dockerfile` packages the same CLI with pinned runtime dependencies. `compose.yaml` starts the selected local image on a loopback port.
 - `examples/` holds the third-party A/B and slow-hook examples and their configuration files; they load without editing gateway core.
+- `tools/customer_console/` is the browser playground for trying reviewed plugins in isolated local Docker containers. Its `drop-in-plugins/` directory is ignored. See the [browser console guide](docs/customer-console.md).
 - `tests/` holds the pytest suite; tests use synthetic plugins, fake providers and mocked transports, never a real provider key or an external API call. Isolate XDG_CONFIG_HOME when exercising CLI provider selection so a developer's saved profile cannot trigger a paid call.
 - `docs/` holds the maintained artifacts and the documentation site:
   - the vision, the plan and the decisions

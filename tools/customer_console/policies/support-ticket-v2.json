@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    "ticket_mask.InternalTicketGuard",
+    "gateway.plugins.add_metadata.MetadataPlugin",
+    "ticket_mask.TicketMaskPlugin",
+    "ticket_mask.OrderMaskPlugin",
+    "gateway.plugins.uppercase.UppercasePlugin"
+  ]
+}
