@@ -211,7 +211,7 @@ The team showed the Customer a recorded demo on 2026-12-04. The combined review 
 
 - **Checked UATs:** None. See the [acceptance-test index](user-acceptance-tests.md#the-tests) and the [missing-handoff declaration](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/README.md#deviations).
 
-Product code is frozen at the [tagged release commit](https://github.com/ITPD-Almo/modular-llm-gateway/commit/f222ce8fcc57f433d4831d16b73b32f6e500fdd2). Staging and production both run that commit. Production was promoted over Tailscale SSH on 2026-12-06. Direct campus-client verification remains pending. See the [operator evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169).
+Product code is frozen at the [tagged release commit](https://github.com/ITPD-Almo/modular-llm-gateway/commit/f222ce8fcc57f433d4831d16b73b32f6e500fdd2). Staging and production both ran that commit. Production was promoted over Tailscale SSH on 2026-12-06. The team stopped the course services on 2026-12-06 at 19:27 Moscow time. Direct campus-client verification remained pending. See the [operator evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169).
 
 ## Quality Requirement Testing Plan
 
