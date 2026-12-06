@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ## [Unreleased]
 
+### Changed
+
+- Rewrite the project README for users, with a pinned terminal installation, a fake-provider smoke test, plugin configuration, and links to the setup and deployment guides.
+
 ## [0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0) - 2026-11-29
 
 ### Changed
