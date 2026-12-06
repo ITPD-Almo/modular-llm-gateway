@@ -6,7 +6,7 @@ The MVP is the released `REL-10` build (`v0.10.0`), the last product commit befo
 
 ## Handoff results
 
-The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `f222ce8fcc57f433d4831d16b73b32f6e500fdd2`; the deployed VM build matches the tag. The [handoff package](../../handoff.md) records the missing live handoff and links the Week 9 preparation. The tested-versus-released distinction: the recorded demo walked through the same candidate content, but no test was executed against a tested build, so every UAT row is `Not run` and acceptance is pending.
+The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `f222ce8fcc57f433d4831d16b73b32f6e500fdd2`; both VM deployments match the tag. The [operator evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169) records a staging timeout-and-recovery replay, a production synthetic chat through the configured plugins, and authenticated HTTPS checks over Tailscale. These checks do not provide a Customer UAT result. The [handoff package](../../handoff.md) links the Week 9 preparation and records the missing live handoff. Every UAT row is `Not run` and acceptance remains pending.
 
 ## Threshold of success results
 
@@ -45,6 +45,8 @@ No goal remains `Open`, so no status sentence follows the table.
 | @atkond2point0  | Review rounds on the README and release branches during the deadline window; the Week 10 planning issues were picked up by the fallback owners.                                                                                                                                                                                  |
 
 ## Deviations
+
+Production was promoted using Tailscale SSH because no campus client was available. Direct university-network verification and the campus run of QR-02 QRT-01 are pending. See the [deployment evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169).
 
 The combined Sprint 10 review and handoff did not take place by the deadline. The recorded demo of 2026-12-04 is the only customer-facing evidence; `**Checked UATs:**` is `None` on `REL-10` and the declaration is linked from the [UAT index](../../docs/user-acceptance-tests.md#the-tests). `QR-09 QRT-01` ends `Not verified`: no valid UT-01 sessions were recruited, so the usability quality claim has no evidence. All four threshold goals end `Missed`. The university VM shutdown is scheduled for the submission date and recorded in the Moodle wrapper. The Sprint 9 review slip is carried from the [Week 9 declaration](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
 
