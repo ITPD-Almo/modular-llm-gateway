@@ -3,7 +3,7 @@
 ## The Tests
 
 | Test              | Journey                                                           | Status | SPRINT-09                | SPRINT-10                 |
-| ----------------- | ----------------------------------------------------------------- | ------ | ------------------------ | ------------------------- |
+|-------------------|-------------------------------------------------------------------|--------|--------------------------|---------------------------|
 | [UAT-01](#uat-01) | Install and try the gateway with one command                      | Active | [Not run][week09-review] | [Not run][week10-handoff] |
 | [UAT-02](#uat-02) | Start the gateway with my plugins in the order I set              | Active | [Not run][week09-review] | [Not run][week10-handoff] |
 | [UAT-03](#uat-03) | See what each plugin did to my request and skip a disabled plugin | Active | [Not run][week09-review] | [Not run][week10-handoff] |
@@ -23,8 +23,9 @@ Install and try the gateway with one command on a clean account, without prepari
 
 **Expected result:** All five demo scenarios pass, the installer receipt and the VM `current-ref` receipt both equal the reviewed source SHA, authenticated health returns HTTP 200 with `{"status":"ok"}`, and the chat reply carries the fake provider answer with an `X-Request-ID` header.
 
-| Sprint | Date | Runner | Build | Result | Evidence | DEC-nnn |
-| ------ | ---- | ------ | ----- | ------ | -------- | ------- |
+| Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                       | DEC-nnn |
+|-----------|------------|--------|---------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 review report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
 
 ## UAT-02
 
@@ -38,8 +39,9 @@ Start the gateway with my plugins in the order I set.
 
 **Expected result:** `llmgw plugins` prints the two entries in fixture order, the trace shows `metadata` applied first and `ab_replace` applied second, and the final reply is `BBBB`.
 
-| Sprint | Date | Runner | Build | Result | Evidence | DEC-nnn |
-| ------ | ---- | ------ | ----- | ------ | -------- | ------- |
+| Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                       | DEC-nnn |
+|-----------|------------|--------|---------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 review report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
 
 ## UAT-03
 
@@ -53,5 +55,6 @@ See what each plugin did to my request and skip a disabled plugin.
 
 **Expected result:** The first reply shows the trace `metadata → uppercase` with `fake: HELLO`; the second reply shows `metadata` only with `fake: hello`, the `uppercase` hook is absent from its trace, and `SlowPlugin` still runs on both requests although it adds no reply trace — prove it with its `request`-stage hook events keyed to each request ID in the operator log.
 
-| Sprint | Date | Runner | Build | Result | Evidence | DEC-nnn |
-| ------ | ---- | ------ | ----- | ------ | -------- | ------- |
+| Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                       | DEC-nnn |
+|-----------|------------|--------|---------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 review report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
