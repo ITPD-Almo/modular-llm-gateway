@@ -190,13 +190,15 @@ None of the seven scheduled user stories was accepted or closed in Sprint 9, so 
 
 ### SPRINT-10
 
-The customer can take over the released MVP through a complete handoff package on the final tagged `REL-10`, with the three acceptance journeys checked on the deployed build and the final repository state delivered.
+The Customer can install and operate the released gateway, exercise its three active acceptance journeys, and take over with setup, deployment and support instructions.
 
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/8)
-- **Planned Velocity:** 0; per the final-sprint recommendation no new user stories were scheduled, and the seven carried stories stay in the unscheduled product backlog because no Customer verdict can be recorded without a review.
+- **Planned Velocity:** 0
 
-The combined Sprint 10 review and handoff did not take place by the due date, so this sprint is executed on the missing-handoff path: `REL-10` is cut and deployed, the handoff package is completed from artifacts, the UAT record carries `Not run` rows linked to the declaration, and the final repository state and reports are delivered. The carried stories return to the unscheduled product backlog with their priority retained.
+The milestone schedules delivery tasks. No user stories were selected, so the planned story points are zero. The team is using the existing [acceptance tests](user-acceptance-tests.md#the-tests) after the [missed Sprint 9 review](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
+
+The team showed the Customer a recorded demo on 2026-12-04. The combined review and handoff still needs a confirmed time. Allow 60 minutes to walk through the deployed release, run the three acceptance journeys and ask for the handoff decision, with several hours afterwards for evidence, CI and Moodle. If held on December 6, declare the compressed schedule in the Week 10 report. If the combined session cannot take place before the cutoff, record the missing handoff and link that declaration from the acceptance-test index.
 
 #### REL-10
 
