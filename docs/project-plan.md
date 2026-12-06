@@ -190,10 +190,13 @@ None of the seven scheduled user stories was accepted or closed in Sprint 9, so 
 
 ### SPRINT-10
 
-Provisional, to be finalized after the rescheduled Sprint 9 review: the final release incorporates the selected usability findings, has reproducible evidence and a complete handover, is frozen for the final demonstration, and delivers the final repository state, the 7-minute deck and the reflection.
+The customer can take over the released MVP through a complete handoff package on the final tagged `REL-10`, with the three acceptance journeys checked on the deployed build and the final repository state delivered.
 
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/8)
+- **Planned Velocity:** 0; per the final-sprint recommendation no new user stories were scheduled, and the seven carried stories stay in the unscheduled product backlog because no Customer verdict can be recorded without a review.
+
+The combined Sprint 10 review and handoff did not take place by the due date, so this sprint is executed on the missing-handoff path: `REL-10` is cut and deployed, the handoff package is completed from artifacts, the UAT record carries `Not run` rows linked to the declaration, and the final repository state and reports are delivered. The carried stories return to the unscheduled product backlog with their priority retained.
 
 #### REL-10
 
