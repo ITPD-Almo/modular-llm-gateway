@@ -6,7 +6,7 @@ The MVP is the released `REL-10` build (`v0.10.0`), the last product commit befo
 
 ## Handoff results
 
-The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `f222ce8fcc57f433d4831d16b73b32f6e500fdd2`; both VM deployments match the tag. The [operator evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169) records a staging timeout-and-recovery replay, a production synthetic chat through the configured plugins, and authenticated HTTPS checks over Tailscale. These checks do not provide a Customer UAT result. The [handoff package](../../handoff.md) links the Week 9 preparation and records the missing live handoff. The UAT index marks each test `Not run`. Customer acceptance remains pending.
+The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `f222ce8fcc57f433d4831d16b73b32f6e500fdd2`. Both VM deployments matched the tag before shutdown. The [operator evidence](https://github.com/ITPD-Almo/modular-llm-gateway/issues/169) records a staging timeout-and-recovery replay, a production synthetic chat through the configured plugins, and authenticated HTTPS checks over Tailscale. These checks do not provide a Customer UAT result. The [handoff package](../../handoff.md) links the Week 9 preparation and records the missing live handoff. The UAT index marks each test `Not run`. Customer acceptance remains pending.
 
 ## Threshold of success results
 
@@ -50,7 +50,7 @@ Production was promoted using Tailscale SSH because no campus client was availab
 
 The Customer was unavailable for the Sprint 10 live review and handoff. The 2026-12-04 video demonstration is the only Customer-facing evidence. UAT-01, UAT-02 and UAT-03 were not run because no Customer review convened. The [UAT index](../../docs/user-acceptance-tests.md#the-tests) links this declaration, and `REL-10` records `Checked UATs: None`. `QR-09 QRT-01` remains `Not verified` because there were no verified counted UT-01 sessions. All four threshold goals end `Missed`. The Sprint 9 review slip is carried from the [Week 9 declaration](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
 
-The gateway and telemetry services are running on the shared university VM at closeout. VM shutdown and the required private-data deletion remain pending in [#174](https://github.com/ITPD-Almo/modular-llm-gateway/issues/174). The Moodle PDF records the current status.
+On 2026-12-06 at 19:27 Moscow time, the team stopped the staging and production gateway, the project access services, analytics and observability. It removed the project’s Funnel route and confirmed the course ports were closed. The shared university VM continued running its unrelated services. The shared-host shutdown deviation and the required private-data deletion remain open in [#174](https://github.com/ITPD-Almo/modular-llm-gateway/issues/174). The Moodle PDF records the date and scope.
 
 ## Privacy
 
