@@ -202,12 +202,22 @@ The team showed the Customer a recorded demo on 2026-12-04. The combined review 
 
 #### REL-10
 
+- **Released:** [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) on 2026-12-06.
+- **Checked QRs:**
+  - [QR-01](quality-requirements/qr/QR-01.md) through QRT-01 on the tagged commit.
+
+  See the [quality requirement testing plan](#quality-requirement-testing-plan) for the dated evidence.
+
+- **Checked UATs:** None recorded. See the [acceptance-test index](user-acceptance-tests.md#the-tests).
+
+Product code is frozen at the [tagged release commit](https://github.com/ITPD-Almo/modular-llm-gateway/commit/f222ce8fcc57f433d4831d16b73b32f6e500fdd2). The tagged build is installed on staging. Campus-client verification and production promotion are pending.
+
 ## Quality Requirement Testing Plan
 
 | QR | QRT | Status | Checked | Planned for sprint | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | [QR-02](quality-requirements/qr/QR-02.md) | [QR-02 QRT-01](quality-requirements/qr/QR-02.md#qrt-01) | Passes | [SPRINT-05](#sprint-05) | [SPRINT-05](#sprint-05) | [Campus staging run on 2026-10-31](https://github.com/ITPD-Almo/modular-llm-gateway/blob/c7dce8ff876d31a57ee0ca93d9428d8444473f6c/reports/week-05/deployment-evidence.md#deployed-qr-02-rerun-through-the-https-gate) |
-| [QR-01](quality-requirements/qr/QR-01.md) | [QR-01 QRT-01](quality-requirements/qr/QR-01.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [102 tests passed in 18.37 s at e26a699](https://github.com/ITPD-Almo/modular-llm-gateway/actions/runs/46285968035) |
+| [QR-01](quality-requirements/qr/QR-01.md) | [QR-01 QRT-01](quality-requirements/qr/QR-01.md#qrt-01) | Passes | [SPRINT-10](#sprint-10) | [SPRINT-09](#sprint-09) | [Passing product CI at the release commit f222ce8](https://github.com/ITPD-Almo/modular-llm-gateway/actions/runs/47663519724/job/146126204186) |
 | [QR-08](quality-requirements/qr/QR-08.md) | [QR-08 QRT-01](quality-requirements/qr/QR-08.md#qrt-01) | Passes | [SPRINT-06](#sprint-06) | [SPRINT-06](#sprint-06) | [Campus staging run on 2026-11-08](https://github.com/ITPD-Almo/modular-llm-gateway/blob/0073150f73e3b755f0f8a29b21cddb1685b7731d/reports/week-06/README.md#qr-08-qrt-01-campus-run) and [release staging re-run](#rel-06) |
 | [QR-09](quality-requirements/qr/QR-09.md) | [QR-09 QRT-01](quality-requirements/qr/QR-09.md#qrt-01) | Not verified | None | [SPRINT-10](#sprint-10) | [Week 8 sample/instrumentation shortfall](usability-tests/ut-01/results.md#limitations) |
 
