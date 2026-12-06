@@ -6,7 +6,7 @@ The MVP is the released `REL-10` build (`v0.10.0`), the last product commit befo
 
 ## Handoff results
 
-The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `9999999999999999999999999999999999999999`; the deployed VM build matches the tag. The [handoff package](../../handoff.md) records the missing live handoff and links the Week 9 preparation. The tested-versus-released distinction: the recorded demo walked through the same candidate content, but no test was executed against a tested build, so every UAT row is `Not run` and acceptance is pending.
+The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `f222ce8fcc57f433d4831d16b73b32f6e500fdd2`; the deployed VM build matches the tag. The [handoff package](../../handoff.md) records the missing live handoff and links the Week 9 preparation. The tested-versus-released distinction: the recorded demo walked through the same candidate content, but no test was executed against a tested build, so every UAT row is `Not run` and acceptance is pending.
 
 ## Threshold of success results
 

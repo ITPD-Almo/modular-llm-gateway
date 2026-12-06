@@ -2,7 +2,7 @@
 
 Install once, then run `llmgw` from any directory. The installer downloads a private uv toolchain and Python 3.12.13, installs the gateway in an isolated environment and runs a real HTTP demo. It does not change system Python, install a system service, edit shell profiles or require sudo, Git, Docker, an account or a provider key.
 
-The installed tool is included in v0.5.0. Its demo uses a deterministic fake provider. Users may explicitly connect their own DeepSeek account using the guided setup below. Gateway client authentication, server TLS, persistent request storage and fleet deployment are not delivered by this installer; outbound DeepSeek calls use HTTPS. The shared university deployment adds its own HTTPS/access gate, described in the [runbook](deployment.md).
+The demo uses a deterministic fake provider. Users may explicitly connect their own DeepSeek account using the guided setup below. Gateway client authentication, server TLS, persistent request storage and fleet deployment are not delivered by this installer; outbound DeepSeek calls use HTTPS. The shared university deployment adds its own HTTPS/access gate, described in the [runbook](deployment.md).
 
 ## Supported targets and requirements
 
@@ -12,10 +12,10 @@ Windows, older systems, restricted networks and other CPU architectures are not 
 
 ## One-line installation
 
-Install the published v0.5.0 release:
+Install the published v0.10.0 release.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ITPD-Almo/modular-llm-gateway/v0.5.0/install.sh | sh -s -- --ref v0.5.0 && export PATH="$HOME/.local/bin:$PATH"
+curl -fsSL https://raw.githubusercontent.com/ITPD-Almo/modular-llm-gateway/v0.10.0/install.sh | sh -s -- --ref v0.10.0 && export PATH="$HOME/.local/bin:$PATH"
 ```
 
 For another reviewed candidate, use its full commit in both places below. `FULL_COMMIT_SHA` is a placeholder to replace, not an executable example:
