@@ -7,12 +7,12 @@ Put a configurable layer between a chat client and an LLM provider. The gateway 
 On Linux or macOS, download and run the installer. It needs a shell, `curl`, `tar`, and an internet connection for the initial download. It installs its own Python runtime and doesn't need Git or Docker. See [supported systems](docs/terminal.md#supported-targets-and-requirements).
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ITPD-Almo/modular-llm-gateway/v0.9.0/install.sh -o llmgw-install.sh &&
-  sh llmgw-install.sh --ref v0.9.0 &&
+curl -fsSL https://raw.githubusercontent.com/ITPD-Almo/modular-llm-gateway/v0.10.0/install.sh -o llmgw-install.sh &&
+  sh llmgw-install.sh --ref v0.10.0 &&
   export PATH="$HOME/.local/bin:$PATH"
 ```
 
-This command installs the source from [release v0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0). The launcher reports `llmgw 0.7.0`, the packaged CLI version in that release. For another build, use the same release tag or full commit in both places in the command. See the [available releases](https://github.com/ITPD-Almo/modular-llm-gateway/releases) and [installation guide](docs/terminal.md#one-line-installation).
+This command installs [release v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0). Run `llmgw --version` to confirm that the launcher reports `llmgw 0.10.0`. For another build, use the same release tag or full commit in both places in the command. See the [available releases](https://github.com/ITPD-Almo/modular-llm-gateway/releases) and [installation guide](docs/terminal.md#one-line-installation).
 
 Run the five-scenario demo with `llmgw demo`. It uses sample data and the fake provider, so it works without an API account. To send your own local test request, start the gateway in one terminal.
 
