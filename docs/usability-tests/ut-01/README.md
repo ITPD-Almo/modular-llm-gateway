@@ -176,22 +176,17 @@ withdrawal, deletion of tool copies and deletion after grading. Recording and co
 declining optional quotes is allowed. Identities, consent records, recordings, raw notes, filtered telemetry and the mapping
 are private and never committed here.
 
-The private text repository (`ITPD-Almo/modular-llm-gateway-usability-data`) held consent, identity mapping, raw notes,
-filtered telemetry, working analysis and the recordings folder link/access instructions; the team-owned recordings folder
-and instructor-access confirmation were private-only and supplied through Moodle/team channels.
-At the final close the team deleted that repository, its history, the recordings folder and every other controlled copy of
-private usability-test data; the dated confirmation is in the Submission 10 Moodle wrapper.
-This sanitized public record stays as the grading evidence: see [results.md](results.md).
+The text records and recordings are held in restricted storage. The team is retaining these materials. See the [Week 10 privacy record](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/README.md#privacy) for the closeout status and [sanitized results](results.md) for the public evidence.
 
 ## Evidence Map
 
-| Evidence | Location |
-| --- | --- |
-| Design and protocol | This record and [session instructions](sessions/README.md) |
-| Surveys | [surveys.md](surveys.md) |
-| Consent template | [consent.md](consent.md) |
-| Counted sanitized notes | `sessions/P-nn.md`, added after sessions |
-| Results, findings and triage | [results.md](results.md), currently an empty template |
-| Private text evidence | Deleted at the final close; dated confirmation in the Submission 10 wrapper. Sanitized results: [results.md](results.md) |
-| Recordings | Team-owned cloud folder, deleted at the final close |
-| Quality verdict | [QR-09 QRT-01](../../quality-requirements/qr/QR-09.md#qrt-01) |
+| Evidence                     | Location                                                            |
+|------------------------------|---------------------------------------------------------------------|
+| Design and protocol          | This record and [session instructions](sessions/README.md)          |
+| Surveys                      | [surveys.md](surveys.md)                                            |
+| Consent template             | [consent.md](consent.md)                                            |
+| Counted sanitized notes      | `sessions/P-nn.md`, added after sessions                            |
+| Results, findings and triage | [results.md](results.md), currently an empty template               |
+| Private text evidence        | Restricted storage. The [sanitized results](results.md) are public. |
+| Recordings                   | Restricted storage. Access details are private.                     |
+| Quality verdict              | [QR-09 QRT-01](../../quality-requirements/qr/QR-09.md#qrt-01)       |
