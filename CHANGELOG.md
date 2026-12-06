@@ -6,7 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ## [Unreleased]
 
-## [0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/tree/v0.10.0) - 2026-12-06
+## [0.10.0] - 2026-12-06
 
 ### Changed
 

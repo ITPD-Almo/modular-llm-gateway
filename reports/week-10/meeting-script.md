@@ -2,41 +2,36 @@
 
 ## Context
 
-- Company operators need a gateway they can install, configure and diagnose from the released build.
-- **Participants:** Customer, @Ali12hamdan, @Mohammed-Nour, @atkond2point0.
-- **Format:** In person on campus, with the deployed build on the university VM.
-- **Goal:** Check the MVP `REL-10` with the customer and obtain the handoff decision.
-- **Materials:** Build `v0.10.0` deployed on the university VM, the [handoff package](../../handoff.md), the [UAT record](../../docs/user-acceptance-tests.md), and the [threshold goals](../../docs/threshold-of-success.md).
+Company operators need a gateway they can install, configure and diagnose, and this session checks whether the released build and the handoff material let the Customer operate it.
 
 ## Agenda
 
-1. 5 minutes.
-   Ask the three permission questions and confirm the deployed tag and commit against the VM receipt.
-2. 30 minutes.
-   Give the customer the test access and run [UAT-01 through UAT-03](../../docs/user-acceptance-tests.md) from their documented start states; if the customer cannot reach the deployment, a teammate runs each test live for the customer to observe and judge.
-3. 15 minutes.
-   Walk through the [handoff package](../../handoff.md): setup, terminal and deployment guides, limitations, the Issues page link and the private values agreed for `## For customer`.
-4. 5 minutes.
-   Compare the still-open threshold goals with their recorded outcomes.
-5. 5 minutes.
-   Read back the UAT outcomes and runners, ask for the handoff decision, and close with the action points and the open-issues link.
+1. **5 minutes.** Nothing shown. Ask the permission questions before starting any recording. Questions 1–3.
+2. **8 minutes.** Show the deployed release and compare its tag and commit to the VM receipt using the [production verification steps](../../docs/deployment.md#production-and-provider-profiles). Show how to reach health and open the product with the private test access. Question 4.
+3. **24 minutes.** Run the [three acceptance journeys](../../docs/user-acceptance-tests.md#the-tests) on the tagged build, eight minutes each. Let the Customer run them; if they cannot reach the gateway, the team runs the same tests live for them to judge. Record a reason for any test that still cannot run. Questions 5–7.
+4. **13 minutes.** Walk through the [handoff](../../handoff.md), including setup, operations, unresolved limitations, where the private values are supplied, and the Issues page. Confirm what the Customer needs for a first trial and how to handle access and any data export. Questions 8–9.
+5. **5 minutes.** Show the [Week 8 carried actions](../week-08/meeting-report.md#action-points), [unresolved questions](../week-08/meeting-report.md#open-questions), [Week 9 handoff preparation](../week-09/README.md#handoff-preparation), and [UT-01 results](../../docs/usability-tests/ut-01/results.md). Check the review arrangement, independent-session evidence and deck/reflection status. Record any fresh decision on the adoption evidence, carried stories or trial settings that affects the handoff. Review only still-open [threshold goals](../../docs/threshold-of-success.md). The four currently recorded goals are `Missed`. Question 10.
+6. **5 minutes.** Show the [handoff](../../handoff.md) and UAT record. Ask for the handoff decision, then read back the tested build, outcomes, decisions and each action with its owner and due date. Questions 11–12.
 
 ## Questions
 
 1. **Closed.** May we record this meeting?
 2. **Closed.** May we publish a sanitized transcript in the project repository?
 3. **Closed.** If you decline publication, may we share the transcript or recording privately with the instructors?
-4. **Open.** Starting from the test account, what happens in UAT-01, UAT-02 and UAT-03 on the deployed `v0.10.0`?
-5. **Open.** What instructions, access and evidence would you need to operate the gateway yourself after the handoff?
-6. **Closed.** Can you accept the handoff with these results and the recorded limitations?
+4. **Closed.** Can you reach the deployed release with the test account?
+5. **Closed.** Did the install-and-try journey produce the documented UAT-01 result?
+6. **Closed.** Did the gateway run the configured plugins in order and produce the UAT-02 reply?
+7. **Closed.** Did the two traces show the expected change after disabling the selected plugin in UAT-03?
+8. **Open.** What instructions, access and data-handling arrangements do you need to operate this build?
+9. **Open.** Which timeout, access, retention or masking setting would change the first trial?
+10. **Open.** Which outstanding story criterion or piece of independent usability evidence would change whether you start the trial?
+11. **Closed.** Do you accept the handoff with these results and limitations?
+12. **Closed.** Does this readback match the decisions, outcomes and next actions?
 
 ## Roles
 
-- @Ali12hamdan moderates and runs the demonstration; @Mohammed-Nour records the tested tag, actual runners, UAT outcomes and the customer's decision; @atkond2point0 observes and tracks unanswered questions.
-- The Customer runs the tests.
-  If access fails at the handoff, @Ali12hamdan runs the remaining tests live for the customer to judge.
+Ali12hamdan moderates and runs the tests if the Customer cannot reach the deployed build. Mohammed-Nour records the tag, runners, outcomes and decisions. Atkond2point0 observes and tracks the remaining questions and actions.
 
 ## Key improvements
 
-- **Before** "Does the gateway work?" **After** "Starting from the test account, what happens in UAT-01, UAT-02 and UAT-03?" The revised question asks for observable outcomes on the released build, not an overall judgement.
-- **Before** "Are the docs good?" **After** "What instructions, access and evidence would you need to operate the gateway yourself after the handoff?" The revised question collects the handoff materials for a concrete job.
+- **Before** “Does the gateway work?” **After** “Did the gateway run the configured plugins in order and produce the UAT-02 reply?” The revised question ties the verdict to an observable result on the build shown.
