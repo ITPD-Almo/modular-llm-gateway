@@ -40,6 +40,8 @@ Expect a healthy status and the reply `fake: HELLO` with the `metadata` and `upp
 
 The local server listens on loopback by default. It relies on an external gate for client authentication and HTTPS on a shared deployment. Load Python plugins you trust. The built-in fake provider gives deterministic responses for checks, and optional DeepSeek use needs a valid key and network access. See the [operating guide](docs/operations.md) for request limits, timeouts, and diagnostics.
 
+Find the maintained product and operating guides in the [documentation index](docs/index.md).
+
 ## License
 
 [MIT](LICENSE).
