@@ -190,10 +190,15 @@ None of the seven scheduled user stories was accepted or closed in Sprint 9, so 
 
 ### SPRINT-10
 
-Provisional, to be finalized after the rescheduled Sprint 9 review: the final release incorporates the selected usability findings, has reproducible evidence and a complete handover, is frozen for the final demonstration, and delivers the final repository state, the 7-minute deck and the reflection.
+The Customer can install and operate the released gateway, exercise its three active acceptance journeys, and take over with setup, deployment and support instructions.
 
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/8)
+- **Planned Velocity:** 0
+
+The milestone schedules delivery tasks. No user stories were selected, so the planned story points are zero. The team is using the existing [acceptance tests](user-acceptance-tests.md#the-tests) after the [missed Sprint 9 review](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
+
+The team showed the Customer a recorded demo on 2026-12-04. The combined review and handoff still needs a confirmed time. Allow 60 minutes to walk through the deployed release, run the three acceptance journeys and ask for the handoff decision, with several hours afterwards for evidence, CI and Moodle. If held on December 6, declare the compressed schedule in the Week 10 report. If the combined session cannot take place before the cutoff, record the missing handoff and link that declaration from the acceptance-test index.
 
 #### REL-10
 
