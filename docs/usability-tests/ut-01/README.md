@@ -176,11 +176,12 @@ withdrawal, deletion of tool copies and deletion after grading. Recording and co
 declining optional quotes is allowed. Identities, consent records, recordings, raw notes, filtered telemetry and the mapping
 are private and never committed here.
 
-The private text repository is [ITPD-Almo/modular-llm-gateway-usability-data](https://github.com/ITPD-Almo/modular-llm-gateway-usability-data).
-Its text-only layout contains consent, identity mapping, raw notes, filtered telemetry, working analysis and the recordings
-folder link/access instructions. The team-owned recordings folder and instructor-access confirmation are private-only and
-are supplied through Moodle/team channels. After grading, delete the private repository, its history and recordings while
-keeping this sanitized public record.
+The private text repository (`ITPD-Almo/modular-llm-gateway-usability-data`) held consent, identity mapping, raw notes,
+filtered telemetry, working analysis and the recordings folder link/access instructions; the team-owned recordings folder
+and instructor-access confirmation were private-only and supplied through Moodle/team channels.
+At the final close the team deleted that repository, its history, the recordings folder and every other controlled copy of
+private usability-test data; the dated confirmation is in the Submission 10 Moodle wrapper.
+This sanitized public record stays as the grading evidence: see [results.md](results.md).
 
 ## Evidence Map
 
@@ -191,6 +192,6 @@ keeping this sanitized public record.
 | Consent template | [consent.md](consent.md) |
 | Counted sanitized notes | `sessions/P-nn.md`, added after sessions |
 | Results, findings and triage | [results.md](results.md), currently an empty template |
-| Private text evidence | [private usability-data repository](https://github.com/ITPD-Almo/modular-llm-gateway-usability-data) |
-| Recordings | Team-owned cloud folder, linked only in private submission |
+| Private text evidence | Deleted at the final close; dated confirmation in the Submission 10 wrapper. Sanitized results: [results.md](results.md) |
+| Recordings | Team-owned cloud folder, deleted at the final close |
 | Quality verdict | [QR-09 QRT-01](../../quality-requirements/qr/QR-09.md#qrt-01) |

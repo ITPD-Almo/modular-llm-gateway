@@ -10,7 +10,7 @@ The focus metric has no eligible observation in the dated preparation query. The
 
 [The results record](../../docs/usability-tests/ut-01/results.md) inventories two guided pilots, no verified counted sample, no available SEQ/SUS aggregate, no measured unaided completion and no defensible participant-derived finding yet. The custodian must human-review consent, eligible profile, capture and actual observations privately; raw videos were not supplied to AI. No counted P-nn note is manufactured. [Session notes/instructions](../../docs/usability-tests/ut-01/sessions/README.md) and [#135](https://github.com/ITPD-Almo/modular-llm-gateway/issues/135) carry the remaining work.
 
-The guided local walkthrough did not verify the staging export. Comparison with actual session telemetry is therefore unavailable. Keep UT-01 Planned, complete its verified independent sessions in SPRINT-09, and select fixes from genuine sanitized findings. This closeout reports missing evidence rather than an aggregate result. Private text is retained in [the private usability-data repository](https://github.com/ITPD-Almo/modular-llm-gateway-usability-data); recordings are in the team-owned UT-01 folder whose URL/access instructions are Moodle-only.
+The guided local walkthrough did not verify the staging export. Comparison with actual session telemetry is therefore unavailable. Keep UT-01 Planned, complete its verified independent sessions in SPRINT-09, and select fixes from genuine sanitized findings. This closeout reports missing evidence rather than an aggregate result. Private text was retained in the private usability-data repository and recordings in the team-owned UT-01 folder, both Moodle-linked; both were deleted at the final close — see the [sanitized results](../../docs/usability-tests/ut-01/results.md).
 
 ## Configuration management
 
@@ -47,7 +47,7 @@ The private text repository and team-owned recordings folder must remain retaine
 | Review script | [reports/week-08/meeting-script.md](meeting-script.md); prepared locally before the cancelled review, published at closeout |
 | Transcript | No Week 8 Customer transcript: the scheduled review was cancelled. |
 | Week 9 handoff | [Week 9 handoff](#week-9-handoff) |
-| Private evidence | Private text repo and recordings folder; access instructions/links remain Moodle-only where required |
+| Private evidence | Private text repository and recordings folder were deleted at the final close; dated confirmation in the Submission 10 wrapper. |
 
 ## Contribution
 
