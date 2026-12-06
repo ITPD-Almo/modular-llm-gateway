@@ -9,7 +9,7 @@
 | [UAT-03](#uat-03) | See what each plugin did to my request and skip a disabled plugin | Active | [Not run][week09-review] | [Not run][week10-handoff] |
 
 [week09-review]: https://github.com/ITPD-Almo/modular-llm-gateway/blob/cc088cfa73432d5bf84e80e9df7e1373c22aa3ab/reports/week-09/README.md#deviations
-[week10-handoff]: https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests
+[week10-handoff]: ../../reports/week-10/meeting-report.md#user-acceptance-tests
 
 ## UAT-01
 
@@ -25,7 +25,7 @@ Install and try the gateway with one command on a clean account, without prepari
 
 | Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                | DEC-nnn |
 |-----------|------------|--------|---------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](../../reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
 
 ## UAT-02
 
@@ -41,7 +41,7 @@ Start the gateway with my plugins in the order I set.
 
 | Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                | DEC-nnn |
 |-----------|------------|--------|---------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](../../reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
 
 ## UAT-03
 
@@ -57,4 +57,4 @@ See what each plugin did to my request and skip a disabled plugin.
 
 | Sprint    | Date       | Runner | Build   | Result  | Evidence                                                                                                                                                                                | DEC-nnn |
 |-----------|------------|--------|---------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
+| SPRINT-10 | 2026-12-06 | —      | v0.10.0 | Not run | [Sprint 10 report](../../reports/week-10/meeting-report.md#user-acceptance-tests): the live review and handoff did not take place. | —       |
