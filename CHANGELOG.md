@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ## [Unreleased]
 
+## [0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/tree/v0.10.0) - 2026-12-06
+
+### Changed
+
+- The Python package version now tracks the release tag (`0.10.0` instead of the stale `0.7.0`) so `llmgw --version` and the release page agree. Gateway API and plugin behavior are unchanged from v0.9.0; existing deployments need no configuration migration or mandatory upgrade.
+
 ## [0.9.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.9.0) - 2026-11-29
 
 ### Changed
