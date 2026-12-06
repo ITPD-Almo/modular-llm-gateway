@@ -2,14 +2,52 @@
 
 ## Summary
 
+The MVP is the released `REL-10` build (`v0.10.0`), the last product commit before the code freeze; the package version now tracks the tag. The combined live review and handoff did not take place by the deadline, so the Customer gave no acceptance decision and no UAT ran; the only customer-facing evidence this sprint is the recorded demo shown asynchronously on 2026-12-04 under DEC-014. All three acceptance tests are recorded `Not run` with the declaration linked from the [UAT index](../../docs/user-acceptance-tests.md#the-tests). Open work: the seven carried stories, the Customer's handoff decision, and `QR-09 QRT-01`, which stays `Not verified`. Product code is frozen at the `v0.10.0` tag; documentation, reports and the reflection merged after it per the final-state rule.
+
 ## Handoff results
+
+The released build is [v0.10.0](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0) at commit `9999999999999999999999999999999999999999`; the deployed VM build matches the tag. The [handoff package](../../handoff.md) records the missing live handoff and links the Week 9 preparation. The tested-versus-released distinction: the recorded demo walked through the same candidate content, but no test was executed against a tested build, so every UAT row is `Not run` and acceptance is pending.
 
 ## Threshold of success results
 
+| Goal                                                | Final status | Final observed result                                                                                                                                           |
+|-----------------------------------------------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [TOS-01](../../docs/threshold-of-success.md#tos-01) | Missed       | No story of MLS-03 received an accepted verdict; see the [Week 4 report](../week-04/README.md).                                                                 |
+| [TOS-02](../../docs/threshold-of-success.md#tos-02) | Missed       | No eligible outside participant recorded an unaided run by the November 13 date.                                                                                |
+| [TOS-03](../../docs/threshold-of-success.md#tos-03) | Missed       | No outside-developer plugin recorded; the internal walkthrough in [#139](https://github.com/ITPD-Almo/modular-llm-gateway/pull/139) verified the workflow only. |
+| [TOS-04](../../docs/threshold-of-success.md#tos-04) | Missed       | The deployment was verified one day late on 2026-10-31; see the [Week 5 deployment evidence](../week-05/deployment-evidence.md#production-core-task-passes).    |
+
+No goal remains `Open`, so no status sentence follows the table.
+
 ## Coverage
+
+| Deliverable            | Where                                                                                                                                                                                                                                                                                                          |
+|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sprint plan            | [docs/project-plan.md#sprint-10](../../docs/project-plan.md#sprint-10)                                                                                                                                                                                                                                         |
+| UAT re-run             | [docs/user-acceptance-tests.md](../../docs/user-acceptance-tests.md), [reports/week-10/meeting-report.md#user-acceptance-tests](meeting-report.md#user-acceptance-tests)                                                                                                                                       |
+| `REL-10`               | [docs/project-plan.md#rel-10](../../docs/project-plan.md#rel-10), [v0.10.0 release](https://github.com/ITPD-Almo/modular-llm-gateway/releases/tag/v0.10.0), [tagged source](https://github.com/ITPD-Almo/modular-llm-gateway/tree/v0.10.0), [released changelog section](../../CHANGELOG.md#0100---2026-12-06) |
+| Project reflection     | [reports/week-10/reflection.md](reflection.md)                                                                                                                                                                                                                                                                 |
+| User-facing README     | [README.md](../../README.md)                                                                                                                                                                                                                                                                                   |
+| Final repository state | [Closed sprint milestones](https://github.com/ITPD-Almo/modular-llm-gateway/milestones?state=closed), [open issues](https://github.com/ITPD-Almo/modular-llm-gateway/issues?q=is%3Aissue+is%3Aopen), [closed pull requests](https://github.com/ITPD-Almo/modular-llm-gateway/pulls?q=is%3Apr+is%3Aclosed)      |
+| Meeting script         | [reports/week-10/meeting-script.md](meeting-script.md)                                                                                                                                                                                                                                                         |
+| Meeting report         | [reports/week-10/meeting-report.md](meeting-report.md)                                                                                                                                                                                                                                                         |
+| Meeting transcript     | None: the live meeting did not take place, so there is nothing to record.                                                                                                                                                                                                                                      |
+| Sprint retrospective   | [reports/week-10/sprint-retrospective.md](sprint-retrospective.md)                                                                                                                                                                                                                                             |
+| AI usage               | [reports/week-10/ai-usage.md](ai-usage.md)                                                                                                                                                                                                                                                                     |
+| Repository evidence    | [Merged pull requests](https://github.com/ITPD-Almo/modular-llm-gateway/pulls?q=is%3Apr+is%3Amerged), [workflow runs on main](https://github.com/ITPD-Almo/modular-llm-gateway/actions?query=branch%3Amain)                                                                                                    |
 
 ## Contribution
 
+| GitHub username | Contribution                                                                                                                                                                                                                                                                                                                     |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| @Mohammed-Nour  | [Sprint 10 planning #190](https://github.com/ITPD-Almo/modular-llm-gateway/pull/190), [release package and changelog #193](https://github.com/ITPD-Almo/modular-llm-gateway/pull/193), [changelog link fix #194](https://github.com/ITPD-Almo/modular-llm-gateway/pull/194), this report, reflection, retrospective and closeout |
+| @Ali12hamdan    | [User README rewrite #192](https://github.com/ITPD-Almo/modular-llm-gateway/pull/192), the handoff package and Sprint 10 script on [#193](https://github.com/ITPD-Almo/modular-llm-gateway/pull/193), and the recorded-demo evidence trail                                                                                       |
+| @atkond2point0  | Review rounds on the README and release branches during the deadline window; the Week 10 planning issues were picked up by the fallback owners.                                                                                                                                                                                  |
+
 ## Deviations
 
+The combined Sprint 10 review and handoff did not take place by the deadline. The recorded demo of 2026-12-04 is the only customer-facing evidence; `**Checked UATs:**` is `None` on `REL-10` and the declaration is linked from the [UAT index](../../docs/user-acceptance-tests.md#the-tests). `QR-09 QRT-01` ends `Not verified`: no valid UT-01 sessions were recruited, so the usability quality claim has no evidence. All four threshold goals end `Missed`. The university VM shutdown is scheduled for the submission date and recorded in the Moodle wrapper. The Sprint 9 review slip is carried from the [Week 9 declaration](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
+
 ## Privacy
+
+No private-only material was committed to the repository. The team deleted the private usability-data repository, the recordings folder and its other controlled copies by the submission deadline; the dated confirmation is in the Week 10 Moodle wrapper. The handoff points to the sanitized results.

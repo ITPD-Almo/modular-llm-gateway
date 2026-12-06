@@ -195,6 +195,7 @@ The Customer can install and operate the released gateway, exercise its three ac
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/ITPD-Almo/modular-llm-gateway/milestone/8)
 - **Planned Velocity:** 0
+- **Actual Velocity:** 0; no carried story received a Customer verdict, there is no later sprint, and the unfinished stories remain open in the unscheduled product backlog.
 
 The milestone schedules delivery tasks. No user stories were selected, so the planned story points are zero. The team is using the existing [acceptance tests](user-acceptance-tests.md#the-tests) after the [missed Sprint 9 review](https://github.com/ITPD-Almo/modular-llm-gateway/blob/d032a91d1e763e585aabf822ff884a4f6c4999b6/reports/week-09/README.md#deviations).
 
