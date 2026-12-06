@@ -52,4 +52,4 @@ The live Sprint 10 review and handoff are missing from the submitted evidence. T
 
 ## Privacy
 
-No private-only material was committed to the repository. Deletion remains pending in [#174](https://github.com/ITPD-Almo/modular-llm-gateway/issues/174). The private usability-data repository was still present when checked on 2026-12-06. The final Moodle wrapper will record the confirmed deletion date for the team-controlled copies. The handoff links the [sanitized results](../../docs/usability-tests/ut-01/results.md).
+No private-only material was committed to the repository. On 2026-12-06, the team revoked shared access to the private repository and the team-owned Drive folder and recording. The team retained the source material. The original owner of the other recording retains access to that file. Deletion remains pending in [#174](https://github.com/ITPD-Almo/modular-llm-gateway/issues/174). The handoff links the [sanitized results](../../docs/usability-tests/ut-01/results.md).
