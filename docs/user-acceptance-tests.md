@@ -2,13 +2,14 @@
 
 ## The Tests
 
-| Test              | Journey                                                           | Status | SPRINT-09                | SPRINT-10   |
-| ----------------- | ----------------------------------------------------------------- | ------ | ------------------------ | ----------- |
-| [UAT-01](#uat-01) | Install and try the gateway with one command                      | Active | [Not run][week09-review] | Not yet run |
-| [UAT-02](#uat-02) | Start the gateway with my plugins in the order I set              | Active | [Not run][week09-review] | Not yet run |
-| [UAT-03](#uat-03) | See what each plugin did to my request and skip a disabled plugin | Active | [Not run][week09-review] | Not yet run |
+| Test              | Journey                                                           | Status | SPRINT-09                | SPRINT-10                 |
+| ----------------- | ----------------------------------------------------------------- | ------ | ------------------------ | ------------------------- |
+| [UAT-01](#uat-01) | Install and try the gateway with one command                      | Active | [Not run][week09-review] | [Not run][week10-handoff] |
+| [UAT-02](#uat-02) | Start the gateway with my plugins in the order I set              | Active | [Not run][week09-review] | [Not run][week10-handoff] |
+| [UAT-03](#uat-03) | See what each plugin did to my request and skip a disabled plugin | Active | [Not run][week09-review] | [Not run][week10-handoff] |
 
 [week09-review]: https://github.com/ITPD-Almo/modular-llm-gateway/blob/cc088cfa73432d5bf84e80e9df7e1373c22aa3ab/reports/week-09/README.md#deviations
+[week10-handoff]: https://github.com/ITPD-Almo/modular-llm-gateway/blob/main/reports/week-10/README.md#deviations
 
 ## UAT-01
 
