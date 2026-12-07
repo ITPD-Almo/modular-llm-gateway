@@ -45,7 +45,7 @@ opentelemetry-proto==1.45.2
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.45.3
     # via
     #   modular-llm-gateway (pyproject.toml)
     #   opentelemetry-exporter-otlp-common
